@@ -9,8 +9,8 @@ export function Footer() {
                 <Logo />
 
                 <div className="flex gap-8 text-sm text-muted-foreground">
-                    <Link to="/legal/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
-                    <Link to="/legal/terms" className="hover:text-white transition-colors">Terms</Link>
+                    <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
+                    <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms</Link>
                     <Link to="mailto:hi@brainflosslabs.com" className="hover:text-white transition-colors">Contact</Link>
                 </div>
 

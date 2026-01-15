@@ -13,9 +13,11 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/legal" element={<LegalLayout />}>
-          <Route path="privacy-policy" element={<Privacy />} />
-          <Route path="terms" element={<Terms />} />
+        <Route path="/privacy-policy" element={<LegalLayout />}>
+          <Route index element={<Privacy />} />
+        </Route>
+        <Route path="/terms-of-service" element={<LegalLayout />}>
+          <Route index element={<Terms />} />
         </Route>
       </Routes>
       <Footer />

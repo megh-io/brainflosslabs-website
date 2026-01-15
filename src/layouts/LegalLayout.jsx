@@ -2,8 +2,8 @@ import React from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 
 const navItems = [
-    { to: '/legal/terms', label: 'Terms of Service' },
-    { to: '/legal/privacy-policy', label: 'Privacy Policy' }
+    { to: '/terms-of-service', label: 'Terms of Service' },
+    { to: '/privacy-policy', label: 'Privacy Policy' }
 ];
 
 export function LegalLayout() {
@@ -24,10 +24,9 @@ export function LegalLayout() {
                                     key={item.to}
                                     to={item.to}
                                     className={({ isActive }) =>
-                                        `py-2 text-sm transition-colors border-l-2 pl-4 -ml-[2px] ${
-                                            isActive
-                                                ? 'border-white text-white font-medium'
-                                                : 'border-transparent text-muted-foreground hover:text-white hover:border-white/50'
+                                        `py-2 text-sm transition-colors border-l-2 pl-4 -ml-[2px] ${isActive
+                                            ? 'border-white text-white font-medium'
+                                            : 'border-transparent text-muted-foreground hover:text-white hover:border-white/50'
                                         }`
                                     }
                                 >
